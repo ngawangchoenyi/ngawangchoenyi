@@ -1,19 +1,26 @@
 # Ngawang Choenyi Sanchez Lhasa
 
-### Physician | PhD Candidate in Clinical Research | Clinical Trial Methodology & Meta-Research
+### Physician | PhD Candidate in Clinical Research (Basel) | Trial Methodology & Clinical AI Evaluation
 
-Spain-registered, EU-trained physician with clinical experience in primary care, out-of-hours medicine, and emergency care, transitioning into academic clinical research in Basel.
+Spain-registered, EU-trained physician with frontline clinical experience across primary care, out-of-hours medicine, and emergency care.
 
-I focus on the design, efficiency, and validity of complex pragmatic clinical trials—combining frontline clinical judgement with reproducible quantitative workflows.
+My work sits at the intersection of **clinical trial methodology**, **meta-research**, and **rigorous evaluation of clinical AI**—focusing on how medical interventions and AI tools are designed, tested, and validated under real-world clinical uncertainty.
 
-#### Research Interests
-* Adaptive platform trials and Trials within Cohorts (TwiCs)
-* Meta-research and open, reproducible clinical research practices
-* Reproducible statistical analysis and simulation in R
+#### Areas of focus
+* Pragmatic, adaptive platform, and cohort-embedded trial designs (TwiCs)
+* Meta-research, reproducibility, and transparent reporting in clinical studies
+* Clinical AI evaluation, safety, and medical benchmarking
+* Reproducible statistical workflows in R and Git
 
-#### Background
-* **PhD Candidate in Clinical Research** — Basel, Switzerland
-* **MD (Degree in Medicine)** — Universidad Miguel Hernández, Spain
-* **Based in:** Lörrach, Germany (Basel area)
-* **Languages:** Spanish & Valencian (Native) · English (Professional) · German A2
+#### Clinical & Academic Background
+* **PhD Candidate in Clinical Research** — Basel, Switzerland *(starting Jan 2027)*
+* **MD (Degree in Medicine)** — Universidad Miguel Hernández, Spain *(registered physician in Spain)*
+* **Clinical practice:** Adult and paediatric triage, risk assessment, escalation decisions, and care under uncertainty across primary and acute settings
+* **Location:** Lörrach, Germany (Basel metropolitan area)
+
+#### Languages
+* **Spanish & Valencian:** Native
+* **English:** Professional working proficiency
+* **German:** A2 (actively learning)
+
 
