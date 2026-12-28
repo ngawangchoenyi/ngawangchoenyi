@@ -1,32 +1,19 @@
 # Ngawang Choenyi Sanchez Lhasa
 
-**Physician | Clinical AI | Ophthalmology AI & Medical Imaging**
+### Physician | PhD Candidate in Clinical Research | Clinical Trial Methodology & Meta-Research
 
-Spain-registered, EU-trained physician with frontline clinical experience across primary care, out-of-hours medicine and emergency care.
+Spain-registered, EU-trained physician with clinical experience in primary care, out-of-hours medicine, and emergency care, transitioning into academic clinical research in Basel.
 
-I am building my professional focus at the intersection of medicine and artificial intelligence, particularly in:
+I focus on the design, efficiency, and validity of complex pragmatic clinical trials—combining frontline clinical judgement with reproducible quantitative workflows.
 
-- Clinical AI evaluation
-- AI safety & medical evals
-- Ophthalmology AI
-- Medical imaging
-- Healthcare AI
+#### Research Interests
+* Adaptive platform trials and Trials within Cohorts (TwiCs)
+* Meta-research and open, reproducible clinical research practices
+* Reproducible statistical analysis and simulation in R
 
-My clinical background includes structured reasoning under uncertainty, risk assessment, triage, escalation decisions and clinical documentation across adult and paediatric presentations.
+#### Background
+* **PhD Candidate in Clinical Research** — Basel, Switzerland
+* **MD (Degree in Medicine)** — Universidad Miguel Hernández, Spain
+* **Based in:** Lörrach, Germany (Basel area)
+* **Languages:** Spanish & Valencian (Native) · English (Professional) · German A2
 
-## Current focus
-
-Building public, reproducible work that develops and demonstrates practical skills in Clinical AI evaluation and medical AI research.
-
-## Background
-
-- Physician registered in Spain
-- Degree in Medicine — Universidad Miguel Hernández
-- Based in Lörrach, Germany — Basel area
-- Spanish & Valencian: Native
-- English: Advanced, self-assessed B2–C1
-- German: A1, currently studying
-
-## Public work
-
-Clinical AI projects will be added here as they are completed and documented.
